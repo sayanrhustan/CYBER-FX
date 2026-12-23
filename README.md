@@ -59,7 +59,7 @@
 ```bash
 pkg update -y
 pkg install git -y
-git clone https://github.com/YOUR_USERNAME/CYBER-FX.git
+git clone https://github.com/sayanrhustan/CYBER-FX.git
 cd CYBER-FX
 bash install.sh
 ```
